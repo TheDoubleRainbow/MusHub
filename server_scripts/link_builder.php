@@ -1,6 +1,6 @@
 <?php
-$client_id = '5702466';
-$client_secret = 'qD1vi5NiPH6HAYk8weRK';
+$client_id = getenv('VK_CLIENT_ID');
+$client_secret = getenv('VK_CLIENT_SECRET');
 $redirect_uri = 'http://hakaton2016/server_scripts/authorization.php';
 $url = 'https://oauth.vk.com/authorize';
 $params = array(
